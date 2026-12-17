@@ -1,0 +1,19 @@
+scope,dataset,Track,Adaptation_labels,Seed,Brier,Delta_Brier,Low,High
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,250,2718,0.21474255747378712,0.00220731507196896,0.0019072968954742672,0.0025236344279274143
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,250,3227,0.21629455467109918,0.003759312269281027,0.003451775746079654,0.004091342651023072
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,250,3757,0.21629602338389436,0.0037607809820761765,0.003395859250458839,0.0041429967980355165
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,1000,2718,0.2125100369082598,-2.520549355835944e-05,-0.00014422705151407152,9.798398284888478e-05
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,1000,3227,0.2131494956455314,0.0006142532437131793,0.0004267810250685631,0.0008082745216943903
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,1000,3757,0.21378868564555392,0.0012534432437357403,0.0010157528998003807,0.0014998582971985463
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,5000,2718,0.21250984737448134,-2.5395027336846115e-05,-0.00014558792044548096,9.936076758574915e-05
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,5000,3227,0.2126276533262543,9.241092443607487e-05,-4.90521382847149e-05,0.00023881958412498756
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Seen-series forward,5000,3757,0.21263843860188794,0.00010319620006974901,-4.566883427901786e-05,0.0002576626029509619
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,250,2718,0.23243720325045222,-0.005652429188830036,-0.007088977870868863,-0.004290191836617337
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,250,3227,0.23271562355776435,-0.005374008881517879,-0.006402552358545033,-0.004422161830413483
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,250,3757,0.23495637012795492,-0.003133262311327348,-0.004754482868601774,-0.0016349310366994474
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,1000,2718,0.23386432793642464,-0.004225304502857589,-0.005682275122724255,-0.0028823495535294733
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,1000,3227,0.23415549472737107,-0.003934137711911154,-0.005488169249713302,-0.002494059301495805
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,1000,3757,0.23447737310393701,-0.003612259335345213,-0.005201491073677011,-0.0021214914724446868
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,5000,2718,0.2336978315172547,-0.004391800922027526,-0.005802652905327016,-0.003090640230084743
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,5000,3227,0.23368445095269183,-0.004405181486590396,-0.005895373490496308,-0.0030117333214809546
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Held-out product groups,5000,3757,0.23418315575679194,-0.003906476682490309,-0.0054636840552477325,-0.0024617385909038976

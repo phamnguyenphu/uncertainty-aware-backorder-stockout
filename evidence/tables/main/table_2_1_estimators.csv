@@ -1,0 +1,11 @@
+dataset,Configuration / score,AP,Brier,Error_prevalence,Error_AP,Error_AP_lift,AURC,Excess_AURC,Error_capture,Accepted_error,Review_fraction,Δ capture vs confidence,Δ capture vs threshold,Latency_ms_per_observation,Single_case_ms
+Backorder,Deterministic (1) / Confidence,0.142,0.099,0.206,0.633,3.074,0.101,0.078,0.183,0.177,0.050,—,—,0.002,3.293
+Backorder,MC dropout (10) / Mutual information,0.128,0.099,0.496,0.450,0.908,0.542,0.391,0.036,0.503,0.050,—,—,0.005,8.102
+Backorder,Deep ensemble (3) / Mutual information,0.113,0.099,0.521,0.795,1.526,0.270,0.102,0.072,0.508,0.050,"-0.020 [-0.080, 0.030]","0.053 [0.026, 0.087]",0.002,3.343
+Backorder,Evidential (1) / Vacuity,0.112,0.099,0.829,0.896,1.081,0.682,0.155,0.058,0.822,0.050,—,—,0.002,2.260
+Backorder,Histogram boosting (1) / Confidence,0.345,0.086,0.165,0.551,3.337,0.054,0.039,0.166,0.145,0.050,—,—,0.004,1.016
+FreshRetail,Deterministic (1) / Confidence,0.608,0.212,0.336,0.434,1.291,0.237,0.173,0.071,0.328,0.050,—,—,0.000796,2.233
+FreshRetail,MC dropout (10) / Mutual information,0.607,0.212,0.336,0.307,0.915,0.371,0.307,0.041,0.339,0.050,—,—,0.002,8.056
+FreshRetail,Deep ensemble (3) / Mutual information,0.609,0.211,0.335,0.338,1.011,0.335,0.272,0.051,0.334,0.050,—,—,0.001,3.496
+FreshRetail,Evidential (1) / Vacuity,0.602,0.213,0.343,0.360,1.052,0.322,0.255,0.057,0.340,0.050,"-0.012 [-0.015, -0.010]","-0.013 [-0.015, -0.010]",0.000686,2.026
+FreshRetail,Histogram boosting (1) / Confidence,0.608,0.212,0.336,0.437,1.301,0.237,0.173,0.072,0.328,0.050,—,—,0.004,0.982

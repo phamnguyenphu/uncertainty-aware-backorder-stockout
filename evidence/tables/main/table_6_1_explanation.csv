@@ -1,0 +1,15 @@
+Dataset / group,Method / stability test,N_explained,Risk_fidelity_error,Uncertainty_fidelity_error,Risk_donor_repeatability_error,Uncertainty_donor_repeatability_error,Risk_rank_stability,Uncertainty_rank_stability,Valid_risk_ranks,Valid_uncertainty_ranks,Seconds_per_case
+Backorder,Marginal donor / Final feature group omitted,720,0.000338,0.000511,0.000405,0.000521,0.888,0.859,720,720,6.99e-05
+Backorder,Marginal donor / Independent refit,720,0.000338,0.000511,0.000405,0.000521,0.803,0.762,720,720,6.99e-05
+Backorder,Compatible donor / Final feature group omitted,720,0.00024,0.000476,0.000268,0.000594,0.814,0.829,720,720,0.000118
+Backorder,Compatible donor / Independent refit,720,0.00024,0.000476,0.000268,0.000594,0.884,0.843,720,720,0.000118
+FreshRetail,Marginal donor / Final feature group omitted,720,0.051,0.003,0.050,0.003,0.665,0.206,720,720,4.46e-05
+FreshRetail,Marginal donor / Independent refit,720,0.051,0.003,0.050,0.003,0.808,0.406,720,720,4.46e-05
+FreshRetail / 2/29/76/60,Marginal donor / Independent refit,21,0.049,0.003,0.047,0.004,0.690,0.357,21,21,4.46e-05
+FreshRetail / 6/4/53/77,Marginal donor / Independent refit,23,0.050,0.004,0.051,0.004,0.826,0.261,23,23,4.46e-05
+FreshRetail / 6/8/29/113,Marginal donor / Independent refit,29,0.052,0.003,0.043,0.003,0.655,0.207,29,29,4.46e-05
+FreshRetail,Compatible donor / Final feature group omitted,720,0.044,0.003,0.043,0.003,0.522,0.084,720,720,8.32e-05
+FreshRetail,Compatible donor / Independent refit,720,0.044,0.003,0.043,0.003,0.848,0.391,720,720,8.32e-05
+FreshRetail / 2/29/76/60,Compatible donor / Independent refit,21,0.036,0.003,0.043,0.003,0.762,0.167,21,21,8.32e-05
+FreshRetail / 6/4/53/77,Compatible donor / Independent refit,23,0.050,0.004,0.036,0.003,0.870,0.283,23,23,8.32e-05
+FreshRetail / 6/8/29/113,Compatible donor / Independent refit,29,0.032,0.003,0.038,0.003,0.845,0.397,29,29,8.32e-05

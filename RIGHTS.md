@@ -1,0 +1,5 @@
+# Rights and access
+
+The benchmark files are acquired from their respective providers under the terms linked in [Data access](docs/data.md). Their terms are separate from any licence selected for the software. This review package grants no new software redistribution licence. Before releasing the repository or publishing an archival record, the rights holders should confirm the permitted scope and select a software licence. FreshRetail attribution remains in the data documentation.
+
+Kaggle labels the CLU data as subject to the competition rules. The public CLU rules do not state a specific restriction on publishing aggregate scientific results. The release includes research figures and aggregate tables computed from both benchmarks. The original competition files, case-level predictions, and model checkpoints are excluded. Results are attributed to the benchmark sources. See the [competition rules](https://www.kaggle.com/competitions/clu/rules) and [dataset page](https://www.kaggle.com/competitions/clu/data).

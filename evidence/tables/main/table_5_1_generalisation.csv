@@ -1,0 +1,11 @@
+Track,Adaptation / labels,N,Prevalence,AP,Brier,ECE,Error_AP,AURC,Brier contrast
+Seen-series forward,Frozen / 0,350000,0.410,0.602,0.213,0.021,0.360,0.322,"0.000 [0.000, 0.000] · reference"
+Seen-series forward,Recalibrated / 250,350000,0.410,0.602,0.215,0.049,0.360,0.322,"0.002 [0.002, 0.003] · worsened"
+Seen-series forward,Adaptation-only refit / 250,350000,0.410,0.557,0.236,0.101,0.334,0.384,"0.023 [0.022, 0.024] · worsened"
+Seen-series forward,Recalibrated / 5000,350000,0.410,0.602,0.213,0.017,0.360,0.322,"-2.54e-05 [-0.000146, 9.94e-05] · inconclusive"
+Seen-series forward,Adaptation-only refit / 5000,350000,0.410,0.572,0.222,0.029,0.342,0.364,"0.009 [0.009, 0.010] · worsened"
+Held-out product groups,Frozen / 0,26530,0.561,0.660,0.238,0.085,0.398,0.367,"0.000 [0.000, 0.000] · reference"
+Held-out product groups,Recalibrated / 250,26530,0.561,0.660,0.232,0.040,0.398,0.367,"-0.006 [-0.007, -0.004] · meaningful improvement"
+Held-out product groups,Adaptation-only refit / 250,26530,0.561,0.536,0.249,0.052,0.425,0.428,"0.011 [0.008, 0.014] · worsened"
+Held-out product groups,Recalibrated / 5000,26530,0.561,0.660,0.234,0.051,0.398,0.367,"-0.004 [-0.006, -0.003] · meaningful improvement"
+Held-out product groups,Adaptation-only refit / 5000,26530,0.561,0.549,0.250,0.061,0.417,0.442,"0.012 [0.009, 0.015] · worsened"

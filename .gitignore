@@ -1,0 +1,21 @@
+# Inputs, generated results and local state
+/data/
+/inputs/
+/runs/
+/outputs/
+/freshretail_inputs/
+/thesis_checkpoints/
+/thesis_*/
+.thesis_*_figure_and_table_components/
+*.zip
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store

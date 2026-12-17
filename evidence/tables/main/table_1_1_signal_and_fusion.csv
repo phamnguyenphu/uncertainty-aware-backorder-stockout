@@ -1,0 +1,15 @@
+dataset,Method,Groups,Parameters,AP,Brier,Recall_at_5pct,AP contrast
+Backorder,Histogram boosting,Historical sales + Inventory + Fulfillment,,0.345,0.086,0.206,—
+Backorder,Concatenation,Historical sales + Inventory + Fulfillment,1025,0.142,0.099,0.109,—
+Backorder,Learned fusion,Historical sales + Inventory + Fulfillment,729,0.127,0.099,0.046,"-0.015 [-0.054, 0.034] vs same-group concat. (99% CI)"
+Backorder,Parameter-matched MLP,Historical sales + Inventory + Fulfillment,755,0.110,0.099,0.017,"-0.032 [-0.089, 0.004] vs full concat. (99% CI)"
+Backorder,Fixed pooling,Historical sales + Inventory + Fulfillment,729,0.137,0.099,0.114,"-0.005 [-0.058, 0.049] vs full concat. (99% CI)"
+Backorder,Fusion without availability input,Historical sales + Inventory + Fulfillment,729,0.128,0.099,0.046,"-0.014 [-0.053, 0.036] vs full concat. (99% CI)"
+Backorder,Fusion without uncertainty input,Historical sales + Inventory + Fulfillment,729,0.127,0.099,0.046,"-0.015 [-0.054, 0.034] vs full concat. (99% CI)"
+FreshRetail,Histogram boosting,Historical sales + Annotated availability + Context,,0.608,0.212,0.088,—
+FreshRetail,Concatenation,Historical sales + Annotated availability + Context,4481,0.608,0.212,0.088,—
+FreshRetail,Learned fusion,Historical sales + Annotated availability + Context,1905,0.606,0.212,0.086,"-0.002 [-0.003, -0.000775] vs same-group concat. (99% CI)"
+FreshRetail,Parameter-matched MLP,Historical sales + Annotated availability + Context,1925,0.606,0.212,0.087,"-0.001 [-0.002, -0.000731] vs full concat. (99% CI)"
+FreshRetail,Fixed pooling,Historical sales + Annotated availability + Context,1905,0.599,0.213,0.084,"-0.008 [-0.010, -0.007] vs full concat. (99% CI)"
+FreshRetail,Fusion without availability input,Historical sales + Annotated availability + Context,1905,0.606,0.212,0.086,"-0.002 [-0.003, -0.000806] vs full concat. (99% CI)"
+FreshRetail,Fusion without uncertainty input,Historical sales + Annotated availability + Context,1905,0.605,0.212,0.086,"-0.003 [-0.004, -0.002] vs full concat. (99% CI)"

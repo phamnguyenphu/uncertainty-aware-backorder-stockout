@@ -1,0 +1,21 @@
+scope,dataset,Policy_family,Weight,Development_cost,Draws,Selected
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Threshold,0.0,1.2707991803278689,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Value,0.0,1.2707991803278689,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Threshold,0.05,1.2334016393442624,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Value,0.05,1.2334016393442624,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Threshold,0.125,1.2334585610200364,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Value,0.125,1.2334585610200364,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Threshold,0.25,1.2334585610200364,12,False
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Value,0.25,1.2333447176684882,12,True
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Threshold,0.5,1.2333447176684882,12,True
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Value,0.5,1.2333447176684882,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Threshold,0.0,3.7588371428571428,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Value,0.0,3.7264414285714285,12,True
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Threshold,0.05,3.7588371428571428,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Value,0.05,3.727464285714286,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Threshold,0.125,3.7588357142857145,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Value,0.125,3.7293042857142855,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Threshold,0.25,3.75874,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Value,0.25,3.731502857142857,12,False
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Threshold,0.5,3.75704,12,True
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Value,0.5,3.7339557142857145,12,False

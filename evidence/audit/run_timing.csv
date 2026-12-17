@@ -1,0 +1,2 @@
+scope,mode,device,wall_seconds,bootstrap_draws,policy_draws
+audit,FULL,cuda,3801.625053261,2000,50

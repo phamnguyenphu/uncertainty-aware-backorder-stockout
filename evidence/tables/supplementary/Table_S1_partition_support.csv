@@ -1,0 +1,13 @@
+scope,dataset,partition,cases,events,prevalence
+audit,Backorder,fit,9349,1080,0.11552037651085678
+audit,Backorder,tune,1431,191,0.1334730957372467
+audit,Backorder,cal,1430,181,0.12657342657342657
+audit,Backorder,policy,1464,186,0.12704918032786885
+audit,Backorder,final,1569,175,0.11153601019757807
+audit,FreshRetail,fit,2650000,1227263,0.46311811320754714
+audit,FreshRetail,tune,550000,214957,0.3908309090909091
+audit,FreshRetail,cal,400000,160980,0.40245
+audit,FreshRetail,policy,350000,137975,0.39421428571428574
+audit,FreshRetail,adapt,450000,201746,0.44832444444444447
+audit,FreshRetail,reserve,50000,22791,0.45582
+audit,FreshRetail,final,350000,143438,0.40982285714285716

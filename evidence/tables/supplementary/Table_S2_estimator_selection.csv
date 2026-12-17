@@ -1,0 +1,7 @@
+scope,dataset,Configuration,Selected,Policy_validation_AURC
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,MC dropout (10),False,0.5376161685123768
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Deep ensemble (3),True,0.30053452935891123
+preliminary snapshot benchmark (frozen-protocol re-evaluation),Backorder,Evidential (1),False,0.6608584503274588
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,MC dropout (10),False,0.3676115443521943
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Deep ensemble (3),False,0.3319897138494132
+frozen-protocol re-evaluation of previously examined holdouts,FreshRetail,Evidential (1),True,0.31132745688353564

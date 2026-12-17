@@ -1,0 +1,13 @@
+dataset,Treatment / calibration,AP,Recall_at_5pct,Brier / contrast,Within-treatment Δ Brier,Log_loss,ECE,Recall contrast
+Backorder,Natural / Raw,0.142,0.109,0.102; Δ —,—,0.361,0.056,— · reference
+Backorder,Natural / Sigmoid,0.142,0.109,"0.099; Δ -0.003 [-0.010, 0.001]","-0.003 [-0.008, 0.00066]",0.349,0.014,"0.000 [0.000, 0.000] · within prespecified margin"
+Backorder,Weighted / Raw,0.155,0.103,"0.237; Δ 0.135 [0.116, 0.151]",—,0.667,0.372,"-0.006 [-0.082, 0.066] · inconclusive"
+Backorder,Weighted / Sigmoid,0.155,0.103,"0.098; Δ -0.004 [-0.010, 0.000247]","-0.139 [-0.154, -0.121]",0.347,0.017,"-0.006 [-0.082, 0.066] · inconclusive"
+Backorder,Resampled / Raw,0.159,0.091,"0.239; Δ 0.137 [0.111, 0.168]",—,0.672,0.373,"-0.017 [-0.095, 0.059] · inconclusive"
+Backorder,Resampled / Sigmoid,0.159,0.091,"0.099; Δ -0.004 [-0.008, -0.00022]","-0.141 [-0.168, -0.117]",0.347,0.018,"-0.017 [-0.095, 0.059] · inconclusive"
+FreshRetail,Natural / Raw,0.608,0.088,0.212; Δ —,—,0.612,0.031,— · reference
+FreshRetail,Natural / Sigmoid,0.608,0.088,"0.212; Δ -0.000448 [-0.000545, -0.000348]","-0.000448 [-0.00052, -0.000369]",0.611,0.023,"0.000 [0.000, 0.000] · within prespecified margin"
+FreshRetail,Weighted / Raw,0.607,0.087,"0.211; Δ -0.000816 [-0.001, -0.00057]",—,0.611,0.012,"-0.000356 [-0.001, 0.00067] · within prespecified margin"
+FreshRetail,Weighted / Sigmoid,0.607,0.087,"0.212; Δ -0.000495 [-0.000647, -0.000333]","0.000321 [0.000223, 0.000414]",0.611,0.023,"-0.000356 [-0.001, 0.00067] · within prespecified margin"
+FreshRetail,Resampled / Raw,0.606,0.087,"0.211; Δ -0.000593 [-0.000847, -0.000376]",—,0.611,0.015,"-0.001 [-0.002, 0.000125] · within prespecified margin"
+FreshRetail,Resampled / Sigmoid,0.606,0.087,"0.212; Δ -0.00038 [-0.000563, -0.000212]","0.000213 [0.000132, 0.000291]",0.611,0.022,"-0.001 [-0.002, 0.000125] · within prespecified margin"

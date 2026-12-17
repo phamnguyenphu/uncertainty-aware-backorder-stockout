@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, cite its versioned archival record when available."
+title: "Uncertainty-Aware Backorder and Stockout Risk Prediction: Reproducibility Package"
+type: software
+authors:
+  - family-names: Anonymous
+version: 1.0.0
+keywords:
+  - stockout prediction
+  - backorder prediction
+  - uncertainty quantification
+  - selective prediction
+  - reproducible research
